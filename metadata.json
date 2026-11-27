@@ -1,0 +1,6 @@
+{
+  "name": "Remix Wall Gallery XR",
+  "description": "Scan your room and hang curated paintings on your walls using controllers or hands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
